@@ -6,10 +6,12 @@ REInventory is a modern, visual inventory management system for tabletop RPGs. I
 
 Here is a list of the features that are planned for future releases:
 
-* **Automatic scaling of max weight**: The maximum weight a character can carry will be automatically calculated based on their strength stat and size.
-* **DM character and inventory creation**: Dungeon Masters will have the ability to create characters and their inventories.
-* **Automatic stats boost**: Adding "+1" to a weapon's name will automatically apply the corresponding stats boost.
+* **DM character and inventory creation**: DMs will have the ability to create characters and their inventories.
 * **Customizable starting backpack**: DMs will be able to define the size of the starting backpack for characters in their campaigns.
+* **Item packs**: Users will have the ability to add multiple items to inventories by creating "item packs"
+* **Hidden magic properties**: DMs will be able to add stats and lore to magic items and toggle visibility for players
+* **Item images**: Items will have and image or an icon making them easier to recognize
+* **More shapes**: More shapes for items and containers
 
 # How to Contribute
 
