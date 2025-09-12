@@ -6,7 +6,6 @@ REInventory is a modern, visual inventory management system for tabletop RPGs. I
 
 Here is a list of the features that are planned for future releases:
 
-* **DM character and inventory creation**: DMs will have the ability to create characters and their inventories.
 * **Customizable starting backpack**: DMs will be able to define the size of the starting backpack for characters in their campaigns.
 * **Item packs**: Users will have the ability to add multiple items to inventories by creating "item packs"
 * **Hidden magic properties**: DMs will be able to add stats and lore to magic items and toggle visibility for players
