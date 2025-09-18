@@ -7,7 +7,6 @@ REInventory is a modern, visual inventory management system for tabletop RPGs. I
 Here is a list of the features that are planned for future releases:
 
 * **Item packs**: Users will have the ability to add multiple items to inventories by creating "item packs"
-* **Item images**: Items will have and image or an icon making them easier to recognize
 * **More shapes**: More shapes for items and containers
 
 # How to Contribute
